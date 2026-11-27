@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE: 23-11-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -10,44 +10,53 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Open Autodesk Fusion 360 and create a new design.
+2. Change in the Document Settings to Hybrid Design.
+3. Select Create Sketch and choose the Top Plane.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+<img width="296" height="370" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/aa303bfc-ced1-42a3-866f-67695e2e4018" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+4. Click Rectangle > Center Rectangle and Draw a rectangle of length 47mm and width 55mm and Click Finish Sketch.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+ <img width="410" height="513" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/732f9c29-18a6-400f-abef-2e0c01e803c0" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5. Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 6mm to get the base of the chair.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+ <img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/c6656fe7-c437-46c7-8824-129ba05cfecd" />
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+6. Click Create Sketch and select the front plane.
+7. Click Rectangle > Two point Rectangle and Draw a rectangle of length 40mm and width 6mm and Click Finish Sketch.
+8. Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 6mm to get the leg of the chairs.
+9. Make the copies of the leg of the table by copy and pasting the component.
+10. Click Finish Sketch.
+
+ <img width="261" height="326" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/6af9faae-e428-4f52-87c5-094885e161f0" />
+
+11. Click Assemble > Joint.
+
+<img width="453" height="566" alt="Screenshot (109)" src="https://github.com/user-attachments/assets/f11cb58f-d920-42d8-97b3-0e4d58b7968b" />
+
+12. Select the surface of the legs and the base to assemble the components.
+13. Click Create Sketch and choose the left side view.
+14. Draw the slanting portion of the chair using a line tool of width 6mm and height 56mm.
+15. Fillet the top edges of radii 2mm and 3mm respectively and click Finish Sketch.
+16. Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 6mm.
+17. Make the copy of the slanting portion by copy and pasting the component.
+18. Click Assemble > Joint. Select the bottom  surface of the slanting portion and the top surface of base to assemble the components.
+19. Click Create Sketch and choose the right side surface of the slanting portion.
+20. Draw the rectangular portion connecting the slanting portion of the chair using a line tool of width 4mm and having distance 16mm between them and click Finish Sketch.
+21. Click Extrude and Select the sketch ,change the operation to a new component and give the extrude distance as 35mm.
+22. Click Assemble > Joint. Select the side of the component and join it with the side surface of the slanting portion.
+
+
 
 ## OUTPUT:
+
+<img width="967" height="690" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/36fe733f-3615-4cb7-9c93-140fa261c13d" />
+
+<img width="1002" height="715" alt="Screenshot (121)" src="https://github.com/user-attachments/assets/8e5a7dff-82b2-40c1-a4ad-0fb590fe7843" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
